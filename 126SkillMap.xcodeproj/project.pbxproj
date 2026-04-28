@@ -3,33 +3,103 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 60;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		30D287372FA12C15008D5BDC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 30D2872E2FA12C15008D5BDC /* Assets.xcassets */; };
+		30D287392FA12C15008D5BDC /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 30D287312FA12C15008D5BDC /* LaunchScreen.storyboard */; };
+		30D2873A2FA12C15008D5BDC /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 30D287332FA12C15008D5BDC /* Main.storyboard */; };
+		30D2873B2FA12C15008D5BDC /* ExternalLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D286F82FA12C15008D5BDC /* ExternalLink.swift */; };
+		30D2873C2FA12C15008D5BDC /* Color+SkillMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D286FA2FA12C15008D5BDC /* Color+SkillMap.swift */; };
+		30D2873D2FA12C15008D5BDC /* SkillMapStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D286FB2FA12C15008D5BDC /* SkillMapStyle.swift */; };
+		30D2873E2FA12C15008D5BDC /* LearningResourceType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D286FE2FA12C15008D5BDC /* LearningResourceType.swift */; };
+		30D2873F2FA12C15008D5BDC /* SkillCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D286FF2FA12C15008D5BDC /* SkillCategory.swift */; };
+		30D287402FA12C15008D5BDC /* SkillEntities.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D287002FA12C15008D5BDC /* SkillEntities.swift */; };
+		30D287412FA12C15008D5BDC /* SkillLevel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D287012FA12C15008D5BDC /* SkillLevel.swift */; };
+		30D287422FA12C15008D5BDC /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D287032FA12C15008D5BDC /* AppRouter.swift */; };
+		30D287432FA12C15008D5BDC /* PersistenceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D287042FA12C15008D5BDC /* PersistenceManager.swift */; };
+		30D287442FA12C15008D5BDC /* PrivacyWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D287052FA12C15008D5BDC /* PrivacyWebView.swift */; };
+		30D287452FA12C15008D5BDC /* SaveService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D287062FA12C15008D5BDC /* SaveService.swift */; };
+		30D287462FA12C15008D5BDC /* StartMainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D287072FA12C15008D5BDC /* StartMainView.swift */; };
+		30D287472FA12C15008D5BDC /* DateFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D287092FA12C15008D5BDC /* DateFormatting.swift */; };
+		30D287482FA12C15008D5BDC /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D2870B2FA12C15008D5BDC /* SettingsViewModel.swift */; };
+		30D287492FA12C15008D5BDC /* SkillMapViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D2870C2FA12C15008D5BDC /* SkillMapViewModel.swift */; };
+		30D2874A2FA12C15008D5BDC /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D2870E2FA12C15008D5BDC /* ContentView.swift */; };
+		30D2874B2FA12C15008D5BDC /* CertificateRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D287102FA12C15008D5BDC /* CertificateRow.swift */; };
+		30D2874C2FA12C15008D5BDC /* FilterChip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D287112FA12C15008D5BDC /* FilterChip.swift */; };
+		30D2874D2FA12C15008D5BDC /* InfoBox.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D287122FA12C15008D5BDC /* InfoBox.swift */; };
+		30D2874E2FA12C15008D5BDC /* LearningSessionRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D287132FA12C15008D5BDC /* LearningSessionRow.swift */; };
+		30D2874F2FA12C15008D5BDC /* ResourceRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D287142FA12C15008D5BDC /* ResourceRow.swift */; };
+		30D287502FA12C15008D5BDC /* SkillCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D287152FA12C15008D5BDC /* SkillCardView.swift */; };
+		30D287512FA12C15008D5BDC /* SkillDetailRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D287162FA12C15008D5BDC /* SkillDetailRow.swift */; };
+		30D287522FA12C15008D5BDC /* StatCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D287172FA12C15008D5BDC /* StatCard.swift */; };
+		30D287532FA12C15008D5BDC /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D2871A2FA12C15008D5BDC /* HomeView.swift */; };
+		30D287542FA12C15008D5BDC /* AddLearningSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D2871C2FA12C15008D5BDC /* AddLearningSessionView.swift */; };
+		30D287552FA12C15008D5BDC /* LearningView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D2871D2FA12C15008D5BDC /* LearningView.swift */; };
+		30D287562FA12C15008D5BDC /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D2871F2FA12C15008D5BDC /* OnboardingView.swift */; };
+		30D287572FA12C15008D5BDC /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D287212FA12C15008D5BDC /* SettingsView.swift */; };
+		30D287582FA12C15008D5BDC /* AddCertificateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D287232FA12C15008D5BDC /* AddCertificateView.swift */; };
+		30D287592FA12C15008D5BDC /* AddResourceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D287242FA12C15008D5BDC /* AddResourceView.swift */; };
+		30D2875A2FA12C15008D5BDC /* AddSkillView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D287252FA12C15008D5BDC /* AddSkillView.swift */; };
+		30D2875B2FA12C15008D5BDC /* EditSkillView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D287262FA12C15008D5BDC /* EditSkillView.swift */; };
+		30D2875C2FA12C15008D5BDC /* SkillDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D287272FA12C15008D5BDC /* SkillDetailView.swift */; };
+		30D2875D2FA12C15008D5BDC /* SkillsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D287282FA12C15008D5BDC /* SkillsListView.swift */; };
+		30D2875E2FA12C15008D5BDC /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D2872A2FA12C15008D5BDC /* StatsView.swift */; };
+		30D2875F2FA12C15008D5BDC /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D2872D2FA12C15008D5BDC /* AppDelegate.swift */; };
+		30D287602FA12C15008D5BDC /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D287342FA12C15008D5BDC /* SceneDelegate.swift */; };
+		30D287612FA12C15008D5BDC /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D287352FA12C15008D5BDC /* ViewController.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		06AD95B2444FA8241398C6D1 /* Pods_126SkillMap.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_126SkillMap.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		302781BF2F8A71FC005A3233 /* 126SkillMap.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 126SkillMap.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		30D286F82FA12C15008D5BDC /* ExternalLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExternalLink.swift; sourceTree = "<group>"; };
+		30D286FA2FA12C15008D5BDC /* Color+SkillMap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+SkillMap.swift"; sourceTree = "<group>"; };
+		30D286FB2FA12C15008D5BDC /* SkillMapStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkillMapStyle.swift; sourceTree = "<group>"; };
+		30D286FE2FA12C15008D5BDC /* LearningResourceType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningResourceType.swift; sourceTree = "<group>"; };
+		30D286FF2FA12C15008D5BDC /* SkillCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkillCategory.swift; sourceTree = "<group>"; };
+		30D287002FA12C15008D5BDC /* SkillEntities.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkillEntities.swift; sourceTree = "<group>"; };
+		30D287012FA12C15008D5BDC /* SkillLevel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkillLevel.swift; sourceTree = "<group>"; };
+		30D287032FA12C15008D5BDC /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
+		30D287042FA12C15008D5BDC /* PersistenceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceManager.swift; sourceTree = "<group>"; };
+		30D287052FA12C15008D5BDC /* PrivacyWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyWebView.swift; sourceTree = "<group>"; };
+		30D287062FA12C15008D5BDC /* SaveService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveService.swift; sourceTree = "<group>"; };
+		30D287072FA12C15008D5BDC /* StartMainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartMainView.swift; sourceTree = "<group>"; };
+		30D287092FA12C15008D5BDC /* DateFormatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateFormatting.swift; sourceTree = "<group>"; };
+		30D2870B2FA12C15008D5BDC /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
+		30D2870C2FA12C15008D5BDC /* SkillMapViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkillMapViewModel.swift; sourceTree = "<group>"; };
+		30D2870E2FA12C15008D5BDC /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		30D287102FA12C15008D5BDC /* CertificateRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CertificateRow.swift; sourceTree = "<group>"; };
+		30D287112FA12C15008D5BDC /* FilterChip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterChip.swift; sourceTree = "<group>"; };
+		30D287122FA12C15008D5BDC /* InfoBox.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoBox.swift; sourceTree = "<group>"; };
+		30D287132FA12C15008D5BDC /* LearningSessionRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningSessionRow.swift; sourceTree = "<group>"; };
+		30D287142FA12C15008D5BDC /* ResourceRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResourceRow.swift; sourceTree = "<group>"; };
+		30D287152FA12C15008D5BDC /* SkillCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkillCardView.swift; sourceTree = "<group>"; };
+		30D287162FA12C15008D5BDC /* SkillDetailRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkillDetailRow.swift; sourceTree = "<group>"; };
+		30D287172FA12C15008D5BDC /* StatCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatCard.swift; sourceTree = "<group>"; };
+		30D2871A2FA12C15008D5BDC /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		30D2871C2FA12C15008D5BDC /* AddLearningSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddLearningSessionView.swift; sourceTree = "<group>"; };
+		30D2871D2FA12C15008D5BDC /* LearningView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningView.swift; sourceTree = "<group>"; };
+		30D2871F2FA12C15008D5BDC /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		30D287212FA12C15008D5BDC /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		30D287232FA12C15008D5BDC /* AddCertificateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddCertificateView.swift; sourceTree = "<group>"; };
+		30D287242FA12C15008D5BDC /* AddResourceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddResourceView.swift; sourceTree = "<group>"; };
+		30D287252FA12C15008D5BDC /* AddSkillView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddSkillView.swift; sourceTree = "<group>"; };
+		30D287262FA12C15008D5BDC /* EditSkillView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditSkillView.swift; sourceTree = "<group>"; };
+		30D287272FA12C15008D5BDC /* SkillDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkillDetailView.swift; sourceTree = "<group>"; };
+		30D287282FA12C15008D5BDC /* SkillsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkillsListView.swift; sourceTree = "<group>"; };
+		30D2872A2FA12C15008D5BDC /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		30D2872D2FA12C15008D5BDC /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		30D2872E2FA12C15008D5BDC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		30D2872F2FA12C15008D5BDC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		30D287302FA12C15008D5BDC /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		30D287322FA12C15008D5BDC /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		30D287342FA12C15008D5BDC /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		30D287352FA12C15008D5BDC /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		CBFB9C42123A5CC1B1DEF9E4 /* Pods-126SkillMap.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-126SkillMap.release.xcconfig"; path = "Target Support Files/Pods-126SkillMap/Pods-126SkillMap.release.xcconfig"; sourceTree = "<group>"; };
+		EDC9927696C1FAD538C4C982 /* Pods-126SkillMap.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-126SkillMap.debug.xcconfig"; path = "Target Support Files/Pods-126SkillMap/Pods-126SkillMap.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		302781D12F8A71FE005A3233 /* Exceptions for "126SkillMap" folder in "126SkillMap" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 302781BE2F8A71FC005A3233 /* 126SkillMap */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		302781C12F8A71FC005A3233 /* 126SkillMap */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				302781D12F8A71FE005A3233 /* Exceptions for "126SkillMap" folder in "126SkillMap" target */,
-			);
-			path = 126SkillMap;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		302781BC2F8A71FC005A3233 /* Frameworks */ = {
@@ -45,8 +115,10 @@
 		302781B62F8A71FC005A3233 = {
 			isa = PBXGroup;
 			children = (
-				302781C12F8A71FC005A3233 /* 126SkillMap */,
+				30D287362FA12C15008D5BDC /* 126SkillMap */,
 				302781C02F8A71FC005A3233 /* Products */,
+				80C4E4D1182F487C076151C6 /* Pods */,
+				6F4852C8B16EAC7A30CAD8F8 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -58,6 +130,209 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		30D286F92FA12C15008D5BDC /* Constants */ = {
+			isa = PBXGroup;
+			children = (
+				30D286F82FA12C15008D5BDC /* ExternalLink.swift */,
+			);
+			path = Constants;
+			sourceTree = "<group>";
+		};
+		30D286FC2FA12C15008D5BDC /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				30D286FA2FA12C15008D5BDC /* Color+SkillMap.swift */,
+				30D286FB2FA12C15008D5BDC /* SkillMapStyle.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		30D286FD2FA12C15008D5BDC /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				30D286F92FA12C15008D5BDC /* Constants */,
+				30D286FC2FA12C15008D5BDC /* Theme */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		30D287022FA12C15008D5BDC /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				30D286FE2FA12C15008D5BDC /* LearningResourceType.swift */,
+				30D286FF2FA12C15008D5BDC /* SkillCategory.swift */,
+				30D287002FA12C15008D5BDC /* SkillEntities.swift */,
+				30D287012FA12C15008D5BDC /* SkillLevel.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		30D287082FA12C15008D5BDC /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				30D287032FA12C15008D5BDC /* AppRouter.swift */,
+				30D287042FA12C15008D5BDC /* PersistenceManager.swift */,
+				30D287052FA12C15008D5BDC /* PrivacyWebView.swift */,
+				30D287062FA12C15008D5BDC /* SaveService.swift */,
+				30D287072FA12C15008D5BDC /* StartMainView.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		30D2870A2FA12C15008D5BDC /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				30D287092FA12C15008D5BDC /* DateFormatting.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		30D2870D2FA12C15008D5BDC /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				30D2870B2FA12C15008D5BDC /* SettingsViewModel.swift */,
+				30D2870C2FA12C15008D5BDC /* SkillMapViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		30D2870F2FA12C15008D5BDC /* App */ = {
+			isa = PBXGroup;
+			children = (
+				30D2870E2FA12C15008D5BDC /* ContentView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		30D287182FA12C15008D5BDC /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				30D287102FA12C15008D5BDC /* CertificateRow.swift */,
+				30D287112FA12C15008D5BDC /* FilterChip.swift */,
+				30D287122FA12C15008D5BDC /* InfoBox.swift */,
+				30D287132FA12C15008D5BDC /* LearningSessionRow.swift */,
+				30D287142FA12C15008D5BDC /* ResourceRow.swift */,
+				30D287152FA12C15008D5BDC /* SkillCardView.swift */,
+				30D287162FA12C15008D5BDC /* SkillDetailRow.swift */,
+				30D287172FA12C15008D5BDC /* StatCard.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		30D287192FA12C15008D5BDC /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		30D2871B2FA12C15008D5BDC /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				30D2871A2FA12C15008D5BDC /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		30D2871E2FA12C15008D5BDC /* Learning */ = {
+			isa = PBXGroup;
+			children = (
+				30D2871C2FA12C15008D5BDC /* AddLearningSessionView.swift */,
+				30D2871D2FA12C15008D5BDC /* LearningView.swift */,
+			);
+			path = Learning;
+			sourceTree = "<group>";
+		};
+		30D287202FA12C15008D5BDC /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				30D2871F2FA12C15008D5BDC /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		30D287222FA12C15008D5BDC /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				30D287212FA12C15008D5BDC /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		30D287292FA12C15008D5BDC /* Skills */ = {
+			isa = PBXGroup;
+			children = (
+				30D287232FA12C15008D5BDC /* AddCertificateView.swift */,
+				30D287242FA12C15008D5BDC /* AddResourceView.swift */,
+				30D287252FA12C15008D5BDC /* AddSkillView.swift */,
+				30D287262FA12C15008D5BDC /* EditSkillView.swift */,
+				30D287272FA12C15008D5BDC /* SkillDetailView.swift */,
+				30D287282FA12C15008D5BDC /* SkillsListView.swift */,
+			);
+			path = Skills;
+			sourceTree = "<group>";
+		};
+		30D2872B2FA12C15008D5BDC /* Stats */ = {
+			isa = PBXGroup;
+			children = (
+				30D2872A2FA12C15008D5BDC /* StatsView.swift */,
+			);
+			path = Stats;
+			sourceTree = "<group>";
+		};
+		30D2872C2FA12C15008D5BDC /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				30D2870F2FA12C15008D5BDC /* App */,
+				30D287182FA12C15008D5BDC /* Components */,
+				30D287192FA12C15008D5BDC /* Dashboard */,
+				30D2871B2FA12C15008D5BDC /* Home */,
+				30D2871E2FA12C15008D5BDC /* Learning */,
+				30D287202FA12C15008D5BDC /* Onboarding */,
+				30D287222FA12C15008D5BDC /* Settings */,
+				30D287292FA12C15008D5BDC /* Skills */,
+				30D2872B2FA12C15008D5BDC /* Stats */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		30D287362FA12C15008D5BDC /* 126SkillMap */ = {
+			isa = PBXGroup;
+			children = (
+				30D286FD2FA12C15008D5BDC /* Core */,
+				30D287022FA12C15008D5BDC /* Models */,
+				30D287082FA12C15008D5BDC /* Router */,
+				30D2870A2FA12C15008D5BDC /* Utilities */,
+				30D2870D2FA12C15008D5BDC /* ViewModels */,
+				30D2872C2FA12C15008D5BDC /* Views */,
+				30D2872D2FA12C15008D5BDC /* AppDelegate.swift */,
+				30D2872E2FA12C15008D5BDC /* Assets.xcassets */,
+				30D2872F2FA12C15008D5BDC /* Info.plist */,
+				30D287312FA12C15008D5BDC /* LaunchScreen.storyboard */,
+				30D287332FA12C15008D5BDC /* Main.storyboard */,
+				30D287342FA12C15008D5BDC /* SceneDelegate.swift */,
+				30D287352FA12C15008D5BDC /* ViewController.swift */,
+			);
+			path = 126SkillMap;
+			sourceTree = "<group>";
+		};
+		6F4852C8B16EAC7A30CAD8F8 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				06AD95B2444FA8241398C6D1 /* Pods_126SkillMap.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		80C4E4D1182F487C076151C6 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				EDC9927696C1FAD538C4C982 /* Pods-126SkillMap.debug.xcconfig */,
+				CBFB9C42123A5CC1B1DEF9E4 /* Pods-126SkillMap.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -65,6 +340,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 302781D22F8A71FE005A3233 /* Build configuration list for PBXNativeTarget "126SkillMap" */;
 			buildPhases = (
+				BB517CBFA250398FA5A9CF86 /* [CP] Check Pods Manifest.lock */,
 				302781BB2F8A71FC005A3233 /* Sources */,
 				302781BC2F8A71FC005A3233 /* Frameworks */,
 				302781BD2F8A71FC005A3233 /* Resources */,
@@ -73,12 +349,7 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				302781C12F8A71FC005A3233 /* 126SkillMap */,
-			);
 			name = 126SkillMap;
-			packageProductDependencies = (
-			);
 			productName = 126SkillMap;
 			productReference = 302781BF2F8A71FC005A3233 /* 126SkillMap.app */;
 			productType = "com.apple.product-type.application";
@@ -99,6 +370,7 @@
 				};
 			};
 			buildConfigurationList = 302781BA2F8A71FC005A3233 /* Build configuration list for PBXProject "126SkillMap" */;
+			compatibilityVersion = "Xcode 15.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -106,8 +378,6 @@
 				Base,
 			);
 			mainGroup = 302781B62F8A71FC005A3233;
-			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
 			productRefGroup = 302781C02F8A71FC005A3233 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -122,24 +392,111 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				30D287372FA12C15008D5BDC /* Assets.xcassets in Resources */,
+				30D287392FA12C15008D5BDC /* LaunchScreen.storyboard in Resources */,
+				30D2873A2FA12C15008D5BDC /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		BB517CBFA250398FA5A9CF86 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-126SkillMap-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		302781BB2F8A71FC005A3233 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				30D2873B2FA12C15008D5BDC /* ExternalLink.swift in Sources */,
+				30D2873C2FA12C15008D5BDC /* Color+SkillMap.swift in Sources */,
+				30D2873D2FA12C15008D5BDC /* SkillMapStyle.swift in Sources */,
+				30D2873E2FA12C15008D5BDC /* LearningResourceType.swift in Sources */,
+				30D2873F2FA12C15008D5BDC /* SkillCategory.swift in Sources */,
+				30D287402FA12C15008D5BDC /* SkillEntities.swift in Sources */,
+				30D287412FA12C15008D5BDC /* SkillLevel.swift in Sources */,
+				30D287422FA12C15008D5BDC /* AppRouter.swift in Sources */,
+				30D287432FA12C15008D5BDC /* PersistenceManager.swift in Sources */,
+				30D287442FA12C15008D5BDC /* PrivacyWebView.swift in Sources */,
+				30D287452FA12C15008D5BDC /* SaveService.swift in Sources */,
+				30D287462FA12C15008D5BDC /* StartMainView.swift in Sources */,
+				30D287472FA12C15008D5BDC /* DateFormatting.swift in Sources */,
+				30D287482FA12C15008D5BDC /* SettingsViewModel.swift in Sources */,
+				30D287492FA12C15008D5BDC /* SkillMapViewModel.swift in Sources */,
+				30D2874A2FA12C15008D5BDC /* ContentView.swift in Sources */,
+				30D2874B2FA12C15008D5BDC /* CertificateRow.swift in Sources */,
+				30D2874C2FA12C15008D5BDC /* FilterChip.swift in Sources */,
+				30D2874D2FA12C15008D5BDC /* InfoBox.swift in Sources */,
+				30D2874E2FA12C15008D5BDC /* LearningSessionRow.swift in Sources */,
+				30D2874F2FA12C15008D5BDC /* ResourceRow.swift in Sources */,
+				30D287502FA12C15008D5BDC /* SkillCardView.swift in Sources */,
+				30D287512FA12C15008D5BDC /* SkillDetailRow.swift in Sources */,
+				30D287522FA12C15008D5BDC /* StatCard.swift in Sources */,
+				30D287532FA12C15008D5BDC /* HomeView.swift in Sources */,
+				30D287542FA12C15008D5BDC /* AddLearningSessionView.swift in Sources */,
+				30D287552FA12C15008D5BDC /* LearningView.swift in Sources */,
+				30D287562FA12C15008D5BDC /* OnboardingView.swift in Sources */,
+				30D287572FA12C15008D5BDC /* SettingsView.swift in Sources */,
+				30D287582FA12C15008D5BDC /* AddCertificateView.swift in Sources */,
+				30D287592FA12C15008D5BDC /* AddResourceView.swift in Sources */,
+				30D2875A2FA12C15008D5BDC /* AddSkillView.swift in Sources */,
+				30D2875B2FA12C15008D5BDC /* EditSkillView.swift in Sources */,
+				30D2875C2FA12C15008D5BDC /* SkillDetailView.swift in Sources */,
+				30D2875D2FA12C15008D5BDC /* SkillsListView.swift in Sources */,
+				30D2875E2FA12C15008D5BDC /* StatsView.swift in Sources */,
+				30D2875F2FA12C15008D5BDC /* AppDelegate.swift in Sources */,
+				30D287602FA12C15008D5BDC /* SceneDelegate.swift in Sources */,
+				30D287612FA12C15008D5BDC /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXVariantGroup section */
+		30D287312FA12C15008D5BDC /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				30D287302FA12C15008D5BDC /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		30D287332FA12C15008D5BDC /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				30D287322FA12C15008D5BDC /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
 /* Begin XCBuildConfiguration section */
 		302781D32F8A71FE005A3233 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = EDC9927696C1FAD538C4C982 /* Pods-126SkillMap.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -147,30 +504,37 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 126SkillMap/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "PathProgress Arc";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-26SkillMap";
+				PRODUCT_BUNDLE_IDENTIFIER = com.sam.p4thpr0gr3ss8rc;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
 		302781D42F8A71FE005A3233 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = CBFB9C42123A5CC1B1DEF9E4 /* Pods-126SkillMap.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -178,25 +542,31 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 126SkillMap/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "PathProgress Arc";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-26SkillMap";
+				PRODUCT_BUNDLE_IDENTIFIER = com.sam.p4thpr0gr3ss8rc;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};

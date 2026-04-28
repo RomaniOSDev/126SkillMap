@@ -2,7 +2,7 @@
 //  ViewController.swift
 //  126SkillMap
 //
-//  Created by Roman on 4/11/26.
+//  Created by Mind Sou on 4/11/26.
 //
 
 import UIKit
